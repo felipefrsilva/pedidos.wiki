@@ -17,6 +17,7 @@
 - **Usuário:** Pessoa que interage de alguma forma com o sistema, pode ser um cliente ou funcionário da lanchonete.
 - **Cozinha:** Área responsável pela preparação dos pedidos
 - **Cadastro do item:** Ação de registro ou edição de um item no banco de dados do sistema.
+- **Gateway de Pagamento**: Serviço externo disponibilizado pelo parceiro para processamento do pagamento
 - **Mercado Pago:** Parceiro que disponibiliza o sistema para processar de pagamento.
 - **Pagamento via QR Code:** Após confirmação do pedido pelo cliente, um código QR é disponibilizado para pagamento pelo cliente.
 - **QR Code:** Código disponibilizado pelo sistema do Mercado Pago para realização do pagamento de um pedido.
